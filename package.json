@@ -1,0 +1,17 @@
+{
+  "name": "mineo-declare-devolve-runner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Refreshes Mineo auth tokens and sends the daily declare_devolve request.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "once": "node src/index.js --once",
+    "dry-run": "node src/index.js --dry-run --once",
+    "check": "node --check src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
